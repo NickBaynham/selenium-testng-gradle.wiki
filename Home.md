@@ -1,0 +1,1 @@
+I created this project to try a new automation framework using Gradle instead of Maven. The testing framework is TestNG which enables parameter based tests to run in parallel on remote selenium servers.
